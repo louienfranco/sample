@@ -160,7 +160,7 @@ export default function SiteHeader() {
               <Button
                 variant="ghost"
                 size="icon"
-                className="rounded-full bg-background text-foreground border border-border shadow-sm hover:bg-muted/60"
+                className="rounded-xl bg-background text-foreground border border-border shadow-sm hover:bg-muted/60"
                 onClick={() =>
                   setTheme(resolvedTheme === "dark" ? "light" : "dark")
                 }
