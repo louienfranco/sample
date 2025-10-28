@@ -5,6 +5,9 @@ import "./globals.css";
 // Theme Color
 import { ThemeProvider } from "@/components/theme/theme-provider";
 
+// Custom Site Header
+import SiteHeader from "@/components/custom/site-dropbar";
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -36,6 +39,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
+          <SiteHeader />
           {children}
         </ThemeProvider>
       </body>
