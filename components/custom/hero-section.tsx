@@ -6,6 +6,8 @@ import { badgeVariants } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { ButtonWithGlow } from "@/components/misc/rgb-button";
 
+import { GridPattern } from "@/components/misc/bg-style";
+
 const root: Variants = {
   hidden: { opacity: 1 },
   show: {
@@ -51,6 +53,19 @@ export default function HeroSection() {
       className="w-full min-h-screen flex flex-col items-center justify-center"
       aria-labelledby="hero-heading"
     >
+      <GridPattern
+        width={28}
+        height={28}
+        cr={1}
+        squares={[
+          [4, 4],
+          [5, 1],
+          [8, 2],
+          [5, 3],
+          [5, 5],
+        ]}
+        className="[mask-image:radial-gradient(300px_circle_at_center,white,transparent)]"
+      />
       <motion.div
         className="container px-4 md:px-6 space-y-10 md:space-y-16 max-w-5xl mx-auto"
         variants={root}

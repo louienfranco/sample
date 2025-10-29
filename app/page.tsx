@@ -1,10 +1,11 @@
 import HeroSection from "@/components/custom/hero-section";
-import Image from "next/image";
+import UnderDev from "@/components/misc/underdev";
 
 export default function Home() {
   return (
     <main>
       <HeroSection />
+      <UnderDev />
     </main>
   );
 }
